@@ -1,0 +1,12 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: settings.basic interact
+tags:
+  - interact
+  - component:settings.basic
+  - category:layout
+  - todo
+properties:
+  junitClassname: settings.basic
+---
+- runFlow: _core.yaml
+# TODO: the rest of the behaviour of the demo

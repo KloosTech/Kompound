@@ -1,0 +1,14 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: settings.basic smoke
+tags:
+  - smoke
+  - component:settings.basic
+  - category:layout
+properties:
+  junitClassname: settings.basic
+---
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: settings.basic
+- runFlow: ../../../_lib/assert-no-crash.yaml

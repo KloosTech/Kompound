@@ -1,0 +1,12 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: status-chip.basic interact
+tags:
+  - interact
+  - component:status-chip.basic
+  - category:display
+  - todo
+properties:
+  junitClassname: status-chip.basic
+---
+- runFlow: _core.yaml
+# TODO: the rest of the behaviour of the demo

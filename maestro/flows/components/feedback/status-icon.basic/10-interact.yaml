@@ -1,0 +1,12 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: status-icon.basic interact
+tags:
+  - interact
+  - component:status-icon.basic
+  - category:feedback
+  - todo
+properties:
+  junitClassname: status-icon.basic
+---
+- runFlow: _core.yaml
+# TODO: the rest of the behaviour of the demo

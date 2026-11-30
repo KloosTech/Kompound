@@ -1,0 +1,25 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: status-icon.basic environments
+tags:
+  - env
+  - component:status-icon.basic
+  - category:feedback
+  - todo
+properties:
+  junitClassname: status-icon.basic
+---
+- runFlow:
+    file: _core.yaml
+    env: { THEME: dark }
+- runFlow:
+    file: _core.yaml
+    env: { RTL: "true" }
+- runFlow:
+    file: _core.yaml
+    env: { FONT: "2.0" }
+- runFlow:
+    file: _core.yaml
+    env: { DENSITY: compact }
+- runFlow:
+    file: _core.yaml
+    env: { LANG: de }

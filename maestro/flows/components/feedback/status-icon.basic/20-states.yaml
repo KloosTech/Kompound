@@ -1,0 +1,19 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: status-icon.basic states
+tags:
+  - states
+  - component:status-icon.basic
+  - category:feedback
+  - todo
+properties:
+  junitClassname: status-icon.basic
+---
+# TODO: disabled, error, empty, loading, long text. Preset controls with CONTROLS (url-encoded, Name::value):
+#   - runFlow: { file: ../../../_lib/open-demo.yaml, env: { DEMO: status-icon.basic, CONTROLS: "control=Enabled::false" } }
+# Controls of this demo:
+#   choiceControl("Status", KStatus.entries
+#   floatControl("Size", 12f..40f, 16f
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: status-icon.basic

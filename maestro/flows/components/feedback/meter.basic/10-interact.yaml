@@ -1,0 +1,12 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: meter.basic interact
+tags:
+  - interact
+  - component:meter.basic
+  - category:feedback
+  - todo
+properties:
+  junitClassname: meter.basic
+---
+- runFlow: _core.yaml
+# TODO: the rest of the behaviour of the demo

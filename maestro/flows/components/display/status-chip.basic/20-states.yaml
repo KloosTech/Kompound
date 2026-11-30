@@ -1,0 +1,21 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: status-chip.basic states
+tags:
+  - states
+  - component:status-chip.basic
+  - category:display
+  - todo
+properties:
+  junitClassname: status-chip.basic
+---
+# TODO: disabled, error, empty, loading, long text. Preset controls with CONTROLS (url-encoded, Name::value):
+#   - runFlow: { file: ../../../_lib/open-demo.yaml, env: { DEMO: status-chip.basic, CONTROLS: "control=Enabled::false" } }
+# Controls of this demo:
+#   choiceControl("Phase", listOf("Loading", "Prefilling", "Generating a long answer", "Done"
+#   boolControl("Busy", true
+#   choiceControl("Tone", KBadgeTone.entries
+#   choiceControl("Emphasis", KBadgeEmphasis.entries
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: status-chip.basic

@@ -1,0 +1,19 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: swipe.actions states
+tags:
+  - states
+  - component:swipe.actions
+  - category:layout
+  - todo
+properties:
+  junitClassname: swipe.actions
+---
+# TODO: disabled, error, empty, loading, long text. Preset controls with CONTROLS (url-encoded, Name::value):
+#   - runFlow: { file: ../../../_lib/open-demo.yaml, env: { DEMO: swipe.actions, CONTROLS: "control=Enabled::false" } }
+# Controls of this demo:
+#   floatControl("Threshold", 0.2f..0.8f, 0.4f
+#   boolControl("Both sides", true
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: swipe.actions

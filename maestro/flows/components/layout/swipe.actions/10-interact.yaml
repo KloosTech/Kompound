@@ -1,0 +1,12 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: swipe.actions interact
+tags:
+  - interact
+  - component:swipe.actions
+  - category:layout
+  - todo
+properties:
+  junitClassname: swipe.actions
+---
+- runFlow: _core.yaml
+# TODO: the rest of the behaviour of the demo

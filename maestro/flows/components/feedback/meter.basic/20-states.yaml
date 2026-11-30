@@ -1,0 +1,22 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: meter.basic states
+tags:
+  - states
+  - component:meter.basic
+  - category:feedback
+  - todo
+properties:
+  junitClassname: meter.basic
+---
+# TODO: disabled, error, empty, loading, long text. Preset controls with CONTROLS (url-encoded, Name::value):
+#   - runFlow: { file: ../../../_lib/open-demo.yaml, env: { DEMO: meter.basic, CONTROLS: "control=Enabled::false" } }
+# Controls of this demo:
+#   floatControl("System", 0f..4000f, 800f
+#   floatControl("Tools", 0f..8000f, 2400f
+#   floatControl("History", 0f..20000f, 9000f
+#   floatControl("Total", 1000f..40000f, 32000f
+#   boolControl("Legend", true
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: meter.basic

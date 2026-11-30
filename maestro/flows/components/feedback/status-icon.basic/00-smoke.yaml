@@ -1,0 +1,14 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: status-icon.basic smoke
+tags:
+  - smoke
+  - component:status-icon.basic
+  - category:feedback
+properties:
+  junitClassname: status-icon.basic
+---
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: status-icon.basic
+- runFlow: ../../../_lib/assert-no-crash.yaml

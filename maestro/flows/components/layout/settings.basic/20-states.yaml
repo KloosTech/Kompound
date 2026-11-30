@@ -1,0 +1,18 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: settings.basic states
+tags:
+  - states
+  - component:settings.basic
+  - category:layout
+  - todo
+properties:
+  junitClassname: settings.basic
+---
+# TODO: disabled, error, empty, loading, long text. Preset controls with CONTROLS (url-encoded, Name::value):
+#   - runFlow: { file: ../../../_lib/open-demo.yaml, env: { DEMO: settings.basic, CONTROLS: "control=Enabled::false" } }
+# Controls of this demo:
+#   textControl("Filter", ""
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: settings.basic

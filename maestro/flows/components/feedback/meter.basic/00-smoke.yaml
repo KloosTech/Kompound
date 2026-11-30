@@ -1,0 +1,14 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: meter.basic smoke
+tags:
+  - smoke
+  - component:meter.basic
+  - category:feedback
+properties:
+  junitClassname: meter.basic
+---
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: meter.basic
+- runFlow: ../../../_lib/assert-no-crash.yaml

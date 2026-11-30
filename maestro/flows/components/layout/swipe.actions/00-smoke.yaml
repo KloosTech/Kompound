@@ -1,0 +1,14 @@
+appId: tech.kloos.kompound.catalog.maestro
+name: swipe.actions smoke
+tags:
+  - smoke
+  - component:swipe.actions
+  - category:layout
+properties:
+  junitClassname: swipe.actions
+---
+- runFlow:
+    file: ../../../_lib/open-demo.yaml
+    env:
+      DEMO: swipe.actions
+- runFlow: ../../../_lib/assert-no-crash.yaml
